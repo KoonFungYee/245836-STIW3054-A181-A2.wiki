@@ -14,9 +14,13 @@ iii. class diagram
 
 ![](https://github.com/KoonFungYee/245836-STIW3054-A181-A2/blob/master/Class%20Diagram.PNG)
 
-iv. Presentation link-[Youtube](https://www.youtube.com/watch?v=rS15hJXCjuw&feature=youtu.be)
+iv. Forgot to talk the dependency in the video
 
-v.References
+![](https://github.com/KoonFungYee/245836-STIW3054-A181-A2/blob/master/dependency.PNG)
+
+v. Presentation link-[Youtube](https://www.youtube.com/watch?v=rS15hJXCjuw&feature=youtu.be)
+
+vi.References
 
 [-Reference 1](https://www.youtube.com/watch?v=ZpBWXTa-aIg)
 [-Reference 2](https://www.youtube.com/watch?v=MlXV7qSpLDY)
